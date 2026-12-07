@@ -1,34 +1,34 @@
 ﻿<div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:2563EB&height=220&section=header&text=Falmi%20Abdi&fontSize=60&fontColor=ffffff" width="100%" alt="Falmi Abdi banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:2563EB&height=220&section=header&text=Mulugeta%20Daba&fontSize=60&fontColor=ffffff" width="100%" alt="Mulugeta Daba banner" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Software+Engineer;Web+%26+Mobile+App+Developer;5+Live+Projects" alt="Software Engineer, Web and Mobile App Developer" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Full-Stack+Web+Developer;React+%7C+NestJS+%7C+TypeScript;Building+Apps+That+Matter" alt="Full-Stack Web Developer, React, NestJS, TypeScript" />
 
-<p>I build web and mobile applications that solve real problems.</p>
+<p>I build modern, responsive, and scalable web applications.</p>
 
-<a href="https://me.jebugeneratradingplc.com/"><img src="https://img.shields.io/badge/Portfolio-Visit-2563EB?style=for-the-badge" alt="Portfolio" /></a>
-<a href="https://t.me/jebuts"><img src="https://img.shields.io/badge/Telegram-Contact-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
+<a href="https://mulee-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-2563EB?style=for-the-badge" alt="Portfolio" /></a>
+<a href="https://linkedin.com/in/mulugeta-daba-475a4235b"><img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://instagram.com/mulee_19"><img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
 
 </div>
 
 <table>
 <tr>
 <td width="36%" valign="middle" align="center">
-<img src="images/spare-parts-hover.svg" width="100%" alt="Falmi Abdi — my photo, broken into spare parts and rebuilt (plays when you point at it)" />
-<p align="center"><em style="font-family:'JetBrains Mono',ui-monospace,monospace;font-size:12px">my photo — broken into spare parts, then rebuilt · hover to replay</em></p>
+<img src="images/mulugeta.png" width="100%" alt="Mulugeta Daba — Full-Stack Web Developer" />
 </td>
 <td width="64%" valign="middle">
 
 ## 🎯 My Mission
 
-I want to build simple, useful software that makes everyday work easier.
+I want to build simple, useful software that makes everyday work easier for real people.
 
 ## 👨‍💻 About Me
 
-- 💻 Software Engineer building **web and mobile apps**
-- 🚀 **5 live projects**, including 2 mobile apps
-- 🏢 Jebu General Trading PLC
-- 🤝 Open to collaboration
+- 💻 Full-Stack Developer building **web and mobile apps**
+- 🚀 **6 live projects** across fintech, edtech, food delivery, and library management
+- 🌱 Currently deepening skills in **React, NestJS, TypeScript**
+- 🤝 Open to collaboration on interesting projects
 - ⚡ Motto: *Keep trying. Failure is a step toward success.*
 
 ### Build → Test → Deploy → Improve
@@ -46,59 +46,50 @@ I want to build simple, useful software that makes everyday work easier.
 <table>
 <tr>
 <td width="50%" valign="top">
-<img src="images/dawolife.png" width="100%" alt="DawoLife home page" />
-<h3>📱 DawoLife</h3>
-<p>Marketplace for finding property and vehicles for sale or rent.</p>
-<p><code>Flutter</code> <code>Next.js</code> <code>Node.js</code> <code>PostgreSQL</code></p>
-<p>🟢 Live · 🔒 Private code · <a href="https://dawolife.jebugeneraltrading.com">Website</a> · <a href="https://play.google.com/store/apps/details?id=com.dawolife.mobile">Google Play</a></p>
+<img src="images/budgetflow.png" width="100%" alt="BudgetFlow home page" />
+<h3>💰 BudgetFlow</h3>
+<p>A secure, lightweight financial tracker that helps users master their money by visualizing income and expenses through an intuitive digital ledger.</p>
+<p><code>PHP</code> <code>MySQL</code></p>
+<p>🟢 Live · <a href="https://github.com/mulee721/Budget-flow-control">GitHub</a></p>
 </td>
 <td width="50%" valign="top">
-<img src="images/aplusfinder.png" width="100%" alt="A+ Finder home page" />
-<h3>📱 A+ Finder</h3>
-<p>Learning platform for Ethiopian universities with notes, past exams, video lessons and an AI tutor.</p>
-<p><code>Flutter</code> <code>Express</code> <code>Prisma</code> <code>PostgreSQL</code></p>
-<p>🟢 Live · 🔒 Private code · <a href="https://aplusfinder.com">Website</a></p>
+<img src="images/scrs.png" width="100%" alt="SCRS University home page" />
+<h3>🎓 SCRS — Student Course Registration</h3>
+<p>Streamlined course registration with intelligent conflict detection, real-time grade tracking, and role-based dashboards for students, lecturers, and administrators.</p>
+<p><code>React</code> <code>TypeScript</code> <code>Tailwind CSS</code> <code>NestJS</code> <code>MongoDB</code></p>
+<p>🟢 Live · <a href="https://scrs-pi.vercel.app/">Website</a> · <a href="https://github.com/mulee721/SCRS">GitHub</a></p>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<img src="images/jebu.png" width="100%" alt="Jebu General Trading home page" />
-<h3>🏢 Jebu General Trading</h3>
-<p>Company website presenting software services, products, team and contacts.</p>
-<p><code>Next.js</code> <code>TypeScript</code> <code>Tailwind CSS</code></p>
-<p>🟢 Live · 🔒 Private code · <a href="https://jebugeneraltrading.com/">Website</a></p>
+<img src="images/ayo.png" width="100%" alt="AYO Food Ordering Platform home page" />
+<h3>🍽️ AYO Food Ordering Platform</h3>
+<p>Full-stack food ordering app — customers explore restaurants, browse menus, place orders, and track purchases while restaurant owners manage their operations.</p>
+<p><code>JavaScript</code> <code>Node.js</code> <code>Express</code></p>
+<p>🟢 Live · <a href="https://github.com/mulee721/AYO-Food-Ordering-Platform">GitHub</a></p>
 </td>
 <td width="50%" valign="top">
-<img src="images/ogeti.png" width="100%" alt="Ogeti Coffee home page" />
-<h3>☕ Ogeti Coffee</h3>
-<p>Website for an Ethiopian coffee house, with menu, gallery and contact form.</p>
-<p><code>Next.js</code> <code>React</code></p>
-<p>🟢 Live · 🔒 Private code · <a href="https://ogeti-coffee.aplusfinder.com/">Website</a></p>
+<img src="images/elibrary.png" width="100%" alt="ELibrary home page" />
+<h3>📚 ELibrary — Digital Library System</h3>
+<p>A digital library platform giving students and researchers access to academic books, research papers, journals, and literary resources — anytime, anywhere.</p>
+<p><code>TypeScript</code> <code>React</code> <code>NestJS</code></p>
+<p>🟢 Live · <a href="https://d-library-nu.vercel.app/login">Website</a></p>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<img src="images/hachalu.png" width="100%" alt="Hachaluu Protocols Suit Gebeya home page" />
-<h3>👔 Hachaluu Protocols — Suit Gebeya</h3>
-<p>Ready-made garments and custom tailoring with order tracking, online in Shashamane.</p>
-<p><code>Next.js</code> <code>React</code> <code>Tailwind CSS</code> <code>Express</code></p>
-<p>🟢 Live · 🔒 Private code · <a href="https://web-zeta-liart-zllzdeam9f.vercel.app/">Website</a></p>
+<img src="images/portfolio.png" width="100%" alt="Mulugeta Developer Portfolio" />
+<h3>🌐 Developer Portfolio</h3>
+<p>A modern, responsive portfolio showcasing my skills, projects, technical experience, and journey as a Full-Stack Web Developer. Built with multilingual support and dark mode.</p>
+<p><code>React</code> <code>TypeScript</code> <code>Tailwind CSS</code></p>
+<p>🟢 Live · <a href="https://mulee-portfolio.vercel.app/">Website</a> · <a href="https://github.com/mulee721/mulee-portfolio">GitHub</a></p>
 </td>
 <td width="50%" valign="top">
-<img src="images/ethiodiasphora.png" width="100%" alt="Ethio Diasphora home page" />
-<h3>🌍 Ethio Diasphora</h3>
-<p>Connects Ethiopian diaspora investors with local business owners seeking investment.</p>
-<p><code>Next.js</code> <code>React</code> <code>Tailwind CSS</code> <code>NestJS</code></p>
-<p>🟡 In development · 🔒 Private code · <a href="https://ethiodiasphora-frontend-ty5f-five.vercel.app/">Website</a></p>
-</td>
-</tr>
-<tr>
-<td colspan="2" valign="top" align="center">
-<img src="images/legash.png" style="width:100%;max-width:440px" alt="Legash home page" />
-<h3>🩸 Legash</h3>
-<p style="max-width:620px;margin:0 auto">Blood donation and blood bank management connecting donors, hospitals and blood banks — requests, campaigns and notifications.</p>
-<p><code>Flutter</code> <code>Node.js</code> <code>Express</code> <code>MongoDB</code> <code>FCM</code></p>
-<p>🟡 In development · <a href="https://github.com/Legash-Team">GitHub</a> · <a href="https://legash-frontend.vercel.app/">Website</a></p>
+<img src="images/srs.png" width="100%" alt="SRS University System home page" />
+<h3>🏛️ SRS University System</h3>
+<p>Web-based Student Registration System for university management — streamlines enrollment, course registration, and academic record handling with real-time data.</p>
+<p><code>PHP</code> <code>MySQL</code></p>
+<p>🟢 Live · <a href="https://github.com/mulee721/srs-university-system">GitHub</a></p>
 </td>
 </tr>
 </table>
@@ -108,18 +99,18 @@ I want to build simple, useful software that makes everyday work easier.
 <h2 align="center">🛠️ Technology Stack</h2>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,cpp,dart,flutter,react,nextjs,tailwind,nodejs,express,nestjs,postgres,mongodb,prisma,firebase,vercel,github&perline=9" alt="TypeScript, JavaScript, C++, Dart, Flutter, React, Next.js, Tailwind CSS, Node.js, Express, NestJS, PostgreSQL, MongoDB, Prisma, Firebase, Vercel, GitHub" />
+  <img src="https://skillicons.dev/icons?i=ts,js,java,cpp,php,react,angular,bootstrap,tailwind,nodejs,express,nestjs,mysql,postgres,sqlite,mongodb,firebase,cloudflare,vercel,github&perline=10" alt="TypeScript, JavaScript, Java, C++, PHP, React, Angular, Bootstrap, Tailwind CSS, Node.js, Express, NestJS, MySQL, PostgreSQL, SQLite, MongoDB, Firebase, Cloudflare, Vercel, GitHub" />
 </p>
 
 <div align="center">
 
 | Area | Technologies |
 |---|---|
-| Mobile | Flutter, Dart |
-| Frontend | Next.js, React, TypeScript, JavaScript, Tailwind CSS |
-| Backend | Node.js, Express, NestJS |
-| Database | PostgreSQL, MongoDB, Prisma |
-| Services and tools | Firebase Cloud Messaging, Vercel, GitHub |
+| Languages | TypeScript, JavaScript, Java, C++, PHP |
+| Frontend | React, Angular, Bootstrap, Tailwind CSS, Vite |
+| Backend | Node.js, Express, NestJS, .NET |
+| Databases | MySQL, PostgreSQL, SQLite, MariaDB, MongoDB |
+| Tools & Services | Firebase, Cloudflare, Vercel, Pandas, Canva |
 
 </div>
 
@@ -128,7 +119,11 @@ I want to build simple, useful software that makes everyday work easier.
 <h2 align="center">📊 GitHub Activity</h2>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=falmiabdi&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
+  <img src="https://github-readme-stats.vercel.app/api?username=mulee721&theme=tokyonight&hide_border=true&show_icons=true" alt="GitHub stats" />
+  <br/>
+  <img src="https://streak-stats.demolab.com/?user=mulee721&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
+  <br/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mulee721&theme=tokyonight&hide_border=true&layout=compact" alt="Top languages" />
 </p>
 
 ---
@@ -137,11 +132,12 @@ I want to build simple, useful software that makes everyday work easier.
 
 <h2>🤝 Let's Build Together</h2>
 
-<p>Do you need a web or mobile app? I'm open to collaboration.</p>
+<p>Looking to collaborate on a web or mobile project? I'm open — let's connect.</p>
 
-<a href="https://me.jebugeneratradingplc.com/"><img src="https://img.shields.io/badge/View-My%20Portfolio-2563EB?style=for-the-badge" alt="View my portfolio" /></a>
-<a href="https://t.me/jebuts"><img src="https://img.shields.io/badge/Message%20me-Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Message me on Telegram" /></a>
-<a href="https://github.com/falmiabdi?tab=followers"><img src="https://img.shields.io/github/followers/falmiabdi?style=for-the-badge&label=Followers" alt="GitHub followers" /></a>
+<a href="https://mulee-portfolio.vercel.app/"><img src="https://img.shields.io/badge/View-My%20Portfolio-2563EB?style=for-the-badge" alt="View my portfolio" /></a>
+<a href="https://linkedin.com/in/mulugeta-daba-475a4235b"><img src="https://img.shields.io/badge/Message%20me-LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="Message me on LinkedIn" /></a>
+<a href="https://instagram.com/mulee_19"><img src="https://img.shields.io/badge/Follow-Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Follow on Instagram" /></a>
+<a href="https://github.com/mulee721?tab=followers"><img src="https://img.shields.io/github/followers/mulee721?style=for-the-badge&label=Followers" alt="GitHub followers" /></a>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,100:0F172A&height=120&section=footer" width="100%" alt="" />
 
