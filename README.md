@@ -203,23 +203,6 @@ const mulugeta = {
 🟢 **Live** · [📂 GitHub](https://github.com/mulee721/Budget-flow-control)
 
 </td>
-<td width="50%" valign="top">
-
-<div align="center">
-<a href="https://github.com/mulee721/srs-university-system" target="_blank">
-<img src="images/srs.png" width="100%" alt="SRS University System" style="border-radius:10px"/>
-</a>
-</div>
-
-### 🏛️ SRS University System
-<p>Web-based Student Registration System for university management — covers enrollment, course registration, real-time academic record handling, and administrative oversight.</p>
-
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-005C84?style=flat-square&logo=mysql&logoColor=white)
-
-🟢 **Live** · [📂 GitHub](https://github.com/mulee721/srs-university-system)
-
-</td>
 </tr>
 </table>
 
