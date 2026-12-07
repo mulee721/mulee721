@@ -214,32 +214,11 @@ const mulugeta = {
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=mulee721&theme=tokyonight&hide_border=true&show_icons=true&include_all_commits=true&count_private=true&cache_seconds=1800" height="180" alt="GitHub stats" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mulee721&theme=tokyonight&hide_border=true&layout=compact&langs_count=8&cache_seconds=1800" height="180" alt="Top languages" />
+<img src="https://streak-stats.demolab.com/?user=mulee721&theme=tokyonight&hide_border=true" width="60%" alt="GitHub contribution streak" />
 
-</div>
+<br><br>
 
-<div align="center">
-
-<img src="https://nirzak-streak-stats.vercel.app/?user=mulee721&theme=tokyonight&hide_border=true&fire=38BDF8&ring=2563EB&currStreakLabel=38BDF8" width="60%" alt="GitHub contribution streak" />
-
-</div>
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=mulee721&theme=tokyo-night&hide_border=true&area=true&color=38BDF8&line=2563EB&point=ffffff&cache_seconds=1800" width="100%" alt="Contribution graph" />
-
-</div>
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
-
----
-
-<h2 align="center">🏆 GitHub Trophies</h2>
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=mulee721&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&row=1" width="100%" alt="GitHub trophies" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mulee721&theme=tokyonight&hide_border=true&layout=compact&langs_count=8" alt="Top languages" />
 
 </div>
 
