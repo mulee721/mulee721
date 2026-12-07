@@ -214,20 +214,20 @@ const mulugeta = {
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=mulee721&theme=tokyonight&hide_border=true&show_icons=true&include_all_commits=true&count_private=true" height="180" alt="GitHub stats" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mulee721&theme=tokyonight&hide_border=true&layout=compact&langs_count=8" height="180" alt="Top languages" />
+<img src="https://github-readme-stats.vercel.app/api?username=mulee721&theme=tokyonight&hide_border=true&show_icons=true&include_all_commits=true&count_private=true&cache_seconds=1800" height="180" alt="GitHub stats" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mulee721&theme=tokyonight&hide_border=true&layout=compact&langs_count=8&cache_seconds=1800" height="180" alt="Top languages" />
 
 </div>
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com/?user=mulee721&theme=tokyonight&hide_border=true&fire=38BDF8&ring=2563EB&currStreakLabel=38BDF8" width="60%" alt="GitHub contribution streak" />
+<img src="https://nirzak-streak-stats.vercel.app/?user=mulee721&theme=tokyonight&hide_border=true&fire=38BDF8&ring=2563EB&currStreakLabel=38BDF8" width="60%" alt="GitHub contribution streak" />
 
 </div>
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=mulee721&theme=tokyo-night&hide_border=true&area=true&color=38BDF8&line=2563EB&point=ffffff" width="100%" alt="Contribution graph" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=mulee721&theme=tokyo-night&hide_border=true&area=true&color=38BDF8&line=2563EB&point=ffffff&cache_seconds=1800" width="100%" alt="Contribution graph" />
 
 </div>
 
